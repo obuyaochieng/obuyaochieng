@@ -40,16 +40,7 @@ Follow my journey on
 
 ### 🔥 Featured Projects
 
-| 🌟 Project | 🔍 Description | 🛠️ Tech |
-|-------------|----------------|----------|
-| [AI-Powered Disaster Relief](#) | Predicting & optimizing disaster aid distribution | Python, Flask, ML |
-| [Smart Budget Tracker](#) | Helps users track and visualize expenses | Django, SQLite, Chart.js |
-| [Mental Health Sentiment Dashboard](#) | Analyzes tweets to detect mental health trends | Python, Pandas, Plotly |
-| [Farm Insights System](#) | Uses rainfall and yield data to support farmers | Django, Power BI |
 
-*(More projects added weekly — stay tuned!)*
-
----
 
 ### ✨ Fun Facts
 - 🌍 I’m based in **Kenya**, passionate about **tech for social change**  
@@ -65,22 +56,9 @@ I'm open to:
 - 📈 Data storytelling projects  
 - 💡 Tech-for-impact initiatives  
 
-📬 **Reach out:** [obuyatech@gmail.com](mailto:obuyatech@gmail.com)
+📬 **Reach out:** [obuyatech@gmail.com](mailto:obuyachieng9@gmail.com)
 
----
 
-### 🖼️ GitHub Stats
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_GITHUB_USERNAME&theme=tokyonight" width="98%"/>
-</p>
-
----
 
 <h3 align="center">🌟 “Code with purpose. Analyze with empathy. Share with the world.” 🌍</h3>
 
