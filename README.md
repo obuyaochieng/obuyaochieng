@@ -56,7 +56,7 @@ I'm open to:
 - 📈 Data storytelling projects  
 - 💡 Tech-for-impact initiatives  
 
-📬 **Reach out:** [obuyatech@gmail.com](mailto:obuyachieng9@gmail.com)
+📬 **Reach out:** [obuyaochieng9@gmail.com](mailto:obuyachieng9@gmail.com)
 
 
 
