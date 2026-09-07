@@ -46,7 +46,7 @@ Follow my journey on
 - 🌍 I’m based in **Kenya**, passionate about **tech for social change**  
 - 📚 Currently exploring **AI for public good**  
 - 💬 I love mentoring and teaching tech to young learners  
-- 🎯 Mission: *1 new project + 1 data story every week*  
+  
 
 ---
 
